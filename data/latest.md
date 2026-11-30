@@ -1,5 +1,5 @@
 # Daily scan data - 2026-11-27
-Generated 2026-11-30T06:28:28+00:00 UTC. Market weather: **RED**.
+Generated 2026-11-30T17:03:31+00:00 UTC. Market weather: **RED**.
 
 | # | Stock | Score | Strategy | Entry | Stop | Target | R:R | Eligible |
 |---|---|---|---|---|---|---|---|---|
