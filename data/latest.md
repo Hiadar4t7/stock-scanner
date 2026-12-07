@@ -1,14 +1,13 @@
-# Daily scan data - 2026-12-03
-Generated 2026-12-04T06:02:21+00:00 UTC. Market weather: **YELLOW**.
+# Daily scan data - 2026-12-04
+Generated 2026-12-07T06:28:08+00:00 UTC. Market weather: **RED**.
 
 | # | Stock | Score | Strategy | Entry | Stop | Target | R:R | Eligible |
 |---|---|---|---|---|---|---|---|---|
-| 1 | PANW Palo Alto Networks | 17/20 | 3 | 461.91 | 442.3494 | 510.8114 | 2.5 | True |
-| 2 | PG Procter & Gamble | 15/20 | 2 | 176.2468 | 166.6069 | 194.2168 | 1.8641 | True |
-| 3 | KO Coca-Cola | 14/20 | 1 | 95.2083 | 92.5339 | 100.56 | 2.0011 | True |
-| 4 | OR.PA L'Oreal | 15/20 | 2 | 459.486 | 432.1258 | 512.636 | 1.9426 | False |
-| 5 | MAR Marriott | 15/20 | 2 | 435.4665 | 404.224 | 487.7265 | 1.6727 | False |
-| 6 | MSFT Microsoft | 15/20 | 4 | 467.11 | 436.6113 | 505.2975 | 1.2521 | False |
+| 1 | PANW Palo Alto Networks | 16/20 | 3 | 466.61 | 442.3975 | 527.1412 | 2.5 | False |
+| 2 | BRK-B Berkshire Hathaway | 16/20 | 2 | 599.9046 | 565.6337 | 657.5946 | 1.6834 | False |
+| 3 | MAR Marriott | 14/20 | 2 | 435.4665 | 404.2491 | 487.7265 | 1.6741 | False |
+| 4 | MSFT Microsoft | 14/20 | 4 | 450.0 | 418.6827 | 501.001 | 1.6285 | False |
+| 5 | PG Procter & Gamble | 13/20 | 2 | 179.1312 | 167.2051 | 199.9712 | 1.7474 | False |
 
 Errors: 1
 - no price data: ROG.SW
