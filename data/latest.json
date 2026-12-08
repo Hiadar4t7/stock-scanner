@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-08T06:28:03+00:00",
+ "generated_at_utc": "2026-12-08T16:50:12+00:00",
  "data_date_us": "2026-12-07",
  "settings": {
   "risk_eur": 20.0,
@@ -26,11 +26,11 @@
  },
  "fx_eur_per_unit": {
   "EUR": 1.0,
-  "USD": 0.9195,
-  "GBP": 1.195014,
-  "CHF": 1.078144,
-  "DKK": 0.133813,
-  "GBp": 0.01195
+  "USD": 0.9194,
+  "GBP": 1.19653,
+  "CHF": 1.076067,
+  "DKK": 0.133803,
+  "GBp": 0.011965
  },
  "counts": {
   "watchlist": 149,
@@ -46,8 +46,8 @@
    "name": "Palo Alto Networks",
    "region": "US",
    "currency": "USD",
-   "eur_per_unit": 0.9195,
-   "live_price_today": null,
+   "eur_per_unit": 0.9194,
+   "live_price_today": 477.38,
    "eligible": false,
    "total": 14,
    "rows": {
@@ -87,9 +87,9 @@
    },
    "other_valid_setups": [],
    "sizing_green_20eur_risk": {
-    "entry_eur": 418.5,
-    "stop_eur": 406.75,
-    "target_eur": 447.88,
+    "entry_eur": 418.46,
+    "stop_eur": 406.7,
+    "target_eur": 447.83,
     "risk_per_share_eur": 11.75,
     "stop_pct": -2.8,
     "target_pct": 7.0,
@@ -97,14 +97,14 @@
     "breakeven_win_rate_pct": 29.0,
     "tradeable": true,
     "shares": 1,
-    "position_eur": 418.5,
+    "position_eur": 418.46,
     "loss_at_stop_eur": -13.75,
     "gain_at_target_eur": 27.38
    },
    "sizing_yellow_10eur_risk": {
-    "entry_eur": 418.5,
-    "stop_eur": 406.75,
-    "target_eur": 447.88,
+    "entry_eur": 418.46,
+    "stop_eur": 406.7,
+    "target_eur": 447.83,
     "risk_per_share_eur": 11.75,
     "stop_pct": -2.8,
     "target_pct": 7.0,
@@ -248,8 +248,8 @@
     "totalDebt": 2712000000,
     "totalCash": 3055000064,
     "ebitda": 1624999936,
-    "forwardPE": 92.4343,
-    "trailingPE": 798.4913,
+    "forwardPE": 96.9226,
+    "trailingPE": 837.2631,
     "trailingPegRatio": null,
     "pegRatio": 15.47,
     "sharesOutstanding": 821000000,
@@ -261,20 +261,20 @@
     "trading_days_to_earnings": 50,
     "eps_up_30d": 50.0,
     "eps_down_30d": 0.0,
-    "market_cap_eur": 343589533380.7592,
+    "market_cap_eur": 343552139223.102,
     "fcf_yield": 0.012,
     "net_debt_to_ebitda": -0.2111,
     "net_cash": true
    },
-   "turnover_eur_m": 3793.9
+   "turnover_eur_m": 3793.4
   },
   {
    "symbol": "MAR",
    "name": "Marriott",
    "region": "US",
    "currency": "USD",
-   "eur_per_unit": 0.9195,
-   "live_price_today": null,
+   "eur_per_unit": 0.9194,
+   "live_price_today": 428.32,
    "eligible": false,
    "total": 14,
    "rows": {
@@ -316,9 +316,9 @@
    },
    "other_valid_setups": [],
    "sizing_green_20eur_risk": {
-    "entry_eur": 400.41,
-    "stop_eur": 374.42,
-    "target_eur": 448.46,
+    "entry_eur": 400.37,
+    "stop_eur": 374.38,
+    "target_eur": 448.42,
     "risk_per_share_eur": 25.99,
     "stop_pct": -6.5,
     "target_pct": 12.0,
@@ -329,9 +329,9 @@
     "reason": "1 share risks more than the risk budget or costs more than the pot"
    },
    "sizing_yellow_10eur_risk": {
-    "entry_eur": 400.41,
-    "stop_eur": 374.42,
-    "target_eur": 448.46,
+    "entry_eur": 400.37,
+    "stop_eur": 374.38,
+    "target_eur": 448.42,
     "risk_per_share_eur": 25.99,
     "stop_pct": -6.5,
     "target_pct": 12.0,
@@ -463,8 +463,8 @@
     "totalDebt": 17678000128,
     "totalCash": 453000000,
     "ebitda": 4940000256,
-    "forwardPE": 31.6636,
-    "trailingPE": 42.4546,
+    "forwardPE": 31.6356,
+    "trailingPE": 42.6989,
     "trailingPegRatio": null,
     "pegRatio": 0.88,
     "sharesOutstanding": 257504397,
@@ -476,7 +476,7 @@
     "trading_days_to_earnings": 45,
     "eps_up_30d": 24.0,
     "eps_down_30d": 0.0,
-    "market_cap_eur": 100823660682.9562,
+    "market_cap_eur": 100812687659.9248,
     "fcf_yield": 0.0241,
     "net_debt_to_ebitda": 3.4868,
     "net_cash": false
@@ -488,8 +488,8 @@
    "name": "Procter & Gamble",
    "region": "US",
    "currency": "USD",
-   "eur_per_unit": 0.9195,
-   "live_price_today": null,
+   "eur_per_unit": 0.9194,
+   "live_price_today": 177.075,
    "eligible": false,
    "total": 13,
    "rows": {
@@ -531,9 +531,9 @@
    },
    "other_valid_setups": [],
    "sizing_green_20eur_risk": {
-    "entry_eur": 164.71,
-    "stop_eur": 153.75,
-    "target_eur": 183.87,
+    "entry_eur": 164.69,
+    "stop_eur": 153.73,
+    "target_eur": 183.85,
     "risk_per_share_eur": 10.96,
     "stop_pct": -6.7,
     "target_pct": 11.6,
@@ -541,14 +541,14 @@
     "breakeven_win_rate_pct": 36.0,
     "tradeable": true,
     "shares": 1,
-    "position_eur": 164.71,
+    "position_eur": 164.69,
     "loss_at_stop_eur": -12.96,
     "gain_at_target_eur": 17.16
    },
    "sizing_yellow_10eur_risk": {
-    "entry_eur": 164.71,
-    "stop_eur": 153.75,
-    "target_eur": 183.87,
+    "entry_eur": 164.69,
+    "stop_eur": 153.73,
+    "target_eur": 183.85,
     "risk_per_share_eur": 10.96,
     "stop_pct": -6.7,
     "target_pct": 11.6,
@@ -680,8 +680,8 @@
     "totalDebt": 38925000704,
     "totalCash": 15365000192,
     "ebitda": 25088000000,
-    "forwardPE": 23.7669,
-    "trailingPE": 26.622,
+    "forwardPE": 23.7971,
+    "trailingPE": 26.6702,
     "trailingPegRatio": null,
     "pegRatio": 6.67,
     "sharesOutstanding": 2317783143,
@@ -693,12 +693,12 @@
     "trading_days_to_earnings": 33,
     "eps_up_30d": 2.0,
     "eps_down_30d": 2.0,
-    "market_cap_eur": 376732529632.9979,
+    "market_cap_eur": 376691528396.8163,
     "fcf_yield": 0.0309,
     "net_debt_to_ebitda": 0.9391,
     "net_cash": false
    },
-   "turnover_eur_m": 1477.0
+   "turnover_eur_m": 1476.8
   }
  ],
  "momentum_top5_strategy6": [
