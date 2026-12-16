@@ -1,5 +1,5 @@
 # Daily scan data - 2026-12-14
-Generated 2026-12-16T01:19:52+00:00 UTC. Market weather: **RED**.
+Generated 2026-12-16T06:28:19+00:00 UTC. Market weather: **RED**.
 
 | # | Stock | Score | Strategy | Entry | Stop | Target | R:R | Eligible |
 |---|---|---|---|---|---|---|---|---|
@@ -10,6 +10,7 @@ Generated 2026-12-16T01:19:52+00:00 UTC. Market weather: **RED**.
 | 5 | AAPL Apple | 10/20 | 4 | 332.67 | 317.712 | 349.1785 | 1.1037 | False |
 | 6 | SBUX Starbucks | 9/20 | 1 | 105.1505 | 101.0926 | 112.12 | 1.7175 | False |
 | 7 | GILD Gilead | 9/20 | 4 | 159.62 | 150.9785 | 171.2315 | 1.3437 | False |
+| 8 | NESN.SW Nestle | 8/20 | 2 | 89.445 | 86.021 | 94.655 | 1.5216 | False |
 
 Errors: 1
 - no price data: ROG.SW
