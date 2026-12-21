@@ -1,11 +1,9 @@
-# Daily scan data - 2026-12-17
-Generated 2026-12-18T11:26:27+00:00 UTC. Market weather: **RED**.
+# Daily scan data - 2026-12-18
+Generated 2026-12-21T06:28:02+00:00 UTC. Market weather: **RED**.
 
 | # | Stock | Score | Strategy | Entry | Stop | Target | R:R | Eligible |
 |---|---|---|---|---|---|---|---|---|
-| 1 | MA Mastercard | 14/20 | 1 | 648.865 | 629.4395 | 682.16 | 1.714 | False |
-| 2 | CMG Chipotle | 12/20 | 4 | 34.59 | 31.7257 | 37.6175 | 1.057 | False |
-| 3 | JNJ Johnson & Johnson | 10/20 | 4 | 252.92 | 240.7665 | 265.5085 | 1.0358 | False |
+| 1 | LMT Lockheed Martin | 13/20 | 1 | 603.1027 | 568.7173 | 657.0 | 1.5675 | False |
 
 Errors: 2
 - no price data: ROG.SW
