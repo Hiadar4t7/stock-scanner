@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-21T06:28:02+00:00",
+ "generated_at_utc": "2026-12-21T13:09:14+00:00",
  "data_date_us": "2026-12-18",
  "settings": {
   "risk_eur": 20.0,
@@ -26,11 +26,11 @@
  },
  "fx_eur_per_unit": {
   "EUR": 1.0,
-  "USD": 0.9358,
-  "GBP": 1.196301,
-  "CHF": 1.079226,
-  "DKK": 0.133769,
-  "GBp": 0.011963
+  "USD": 0.9336,
+  "GBP": 1.194187,
+  "CHF": 1.078097,
+  "DKK": 0.133767,
+  "GBp": 0.011942
  },
  "counts": {
   "watchlist": 150,
@@ -46,7 +46,7 @@
    "name": "Lockheed Martin",
    "region": "US",
    "currency": "USD",
-   "eur_per_unit": 0.9358,
+   "eur_per_unit": 0.9336,
    "live_price_today": null,
    "eligible": false,
    "total": 13,
@@ -87,10 +87,10 @@
    },
    "other_valid_setups": [],
    "sizing_green_20eur_risk": {
-    "entry_eur": 564.38,
-    "stop_eur": 532.21,
-    "target_eur": 614.82,
-    "risk_per_share_eur": 32.18,
+    "entry_eur": 563.06,
+    "stop_eur": 530.95,
+    "target_eur": 613.38,
+    "risk_per_share_eur": 32.1,
     "stop_pct": -5.7,
     "target_pct": 8.9,
     "risk_budget_eur": 20.0,
@@ -100,10 +100,10 @@
     "reason": "1 share risks more than the risk budget or costs more than the pot"
    },
    "sizing_yellow_10eur_risk": {
-    "entry_eur": 564.38,
-    "stop_eur": 532.21,
-    "target_eur": 614.82,
-    "risk_per_share_eur": 32.18,
+    "entry_eur": 563.06,
+    "stop_eur": 530.95,
+    "target_eur": 613.38,
+    "risk_per_share_eur": 32.1,
     "stop_pct": -5.7,
     "target_pct": 8.9,
     "risk_budget_eur": 10.0,
@@ -247,12 +247,12 @@
     "trading_days_to_earnings": 26,
     "eps_up_30d": 15.0,
     "eps_down_30d": 2.0,
-    "market_cap_eur": 129955247858.5387,
+    "market_cap_eur": 129649726956.7558,
     "fcf_yield": 0.0407,
     "net_debt_to_ebitda": 1.4747,
     "net_cash": false
    },
-   "turnover_eur_m": 679.7
+   "turnover_eur_m": 678.1
   }
  ],
  "momentum_top5_strategy6": [
