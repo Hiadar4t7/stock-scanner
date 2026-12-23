@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-22T12:47:18+00:00",
+ "generated_at_utc": "2026-12-23T06:28:08+00:00",
  "data_date_us": "2026-12-21",
  "settings": {
   "risk_eur": 20.0,
@@ -26,11 +26,11 @@
  },
  "fx_eur_per_unit": {
   "EUR": 1.0,
-  "USD": 0.9349,
-  "GBP": 1.195986,
-  "CHF": 1.081514,
-  "DKK": 0.133769,
-  "GBp": 0.01196
+  "USD": 0.9362,
+  "GBP": 1.1951,
+  "CHF": 1.081338,
+  "DKK": 0.133788,
+  "GBp": 0.011951
  },
  "counts": {
   "watchlist": 150,
@@ -47,7 +47,7 @@
    "region": "FR",
    "currency": "EUR",
    "eur_per_unit": 1.0,
-   "live_price_today": 453.4,
+   "live_price_today": null,
    "eligible": false,
    "total": 13,
    "rows": {
@@ -236,17 +236,17 @@
     "totalDebt": 16712599552,
     "totalCash": 4048800000,
     "ebitda": 10349500416,
-    "forwardPE": 29.5689,
-    "trailingPE": 38.4847,
+    "forwardPE": 29.3601,
+    "trailingPE": 38.2131,
     "trailingPegRatio": null,
-    "pegRatio": 3.78,
+    "pegRatio": 3.81,
     "sharesOutstanding": 533314966,
     "shortPercentOfFloat": null,
     "recommendationMean": 2.0417,
     "numberOfAnalystOpinions": 24,
     "targetMeanPrice": 459.8333,
     "next_earnings": "2027-02-11",
-    "trading_days_to_earnings": 37,
+    "trading_days_to_earnings": 36,
     "eps_up_30d": 6.0,
     "eps_down_30d": 1.0,
     "market_cap_eur": 240391720924.5,
