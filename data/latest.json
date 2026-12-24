@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T12:26:28+00:00",
- "data_date_us": "2026-12-21",
+ "generated_at_utc": "2026-12-24T06:28:09+00:00",
+ "data_date_us": "2026-12-23",
  "settings": {
   "risk_eur": 20.0,
   "pot_eur": 500.0,
@@ -11,26 +11,26 @@
  "market": {
   "weather": "RED",
   "spy": {
-   "close": 731.48,
-   "sma50": 741.0566,
-   "sma200": 736.18,
-   "perf_3m": -0.0542,
-   "date": "2026-12-21"
+   "close": 734.44,
+   "sma50": 739.1972,
+   "sma200": 736.7185,
+   "perf_3m": -0.0427,
+   "date": "2026-12-23"
   },
-  "vix": 17.0,
+  "vix": 15.68,
   "dax": {
-   "close": 25786.97,
-   "sma50": 25664.14,
-   "sma200": 25084.92
+   "close": 26305.62,
+   "sma50": 25697.89,
+   "sma200": 25110.96
   }
  },
  "fx_eur_per_unit": {
   "EUR": 1.0,
-  "USD": 0.9363,
-  "GBP": 1.1952,
-  "CHF": 1.081093,
-  "DKK": 0.133784,
-  "GBp": 0.011952
+  "USD": 0.9354,
+  "GBP": 1.194986,
+  "CHF": 1.082989,
+  "DKK": 0.133789,
+  "GBp": 0.01195
  },
  "counts": {
   "watchlist": 150,
@@ -46,8 +46,8 @@
    "name": "Unilever",
    "region": "UK",
    "currency": "GBp",
-   "eur_per_unit": 0.011952,
-   "live_price_today": 5106.7832,
+   "eur_per_unit": 0.01195,
+   "live_price_today": null,
    "eligible": false,
    "total": 13,
    "rows": {
@@ -89,9 +89,9 @@
    },
    "other_valid_setups": [],
    "sizing_green_20eur_risk": {
-    "entry_eur": 62.49,
-    "stop_eur": 59.17,
-    "target_eur": 67.82,
+    "entry_eur": 62.47,
+    "stop_eur": 59.16,
+    "target_eur": 67.81,
     "risk_per_share_eur": 3.31,
     "stop_pct": -5.3,
     "target_pct": 8.5,
@@ -99,14 +99,14 @@
     "breakeven_win_rate_pct": 38.0,
     "tradeable": true,
     "shares": 6,
-    "position_eur": 374.91,
+    "position_eur": 374.84,
     "loss_at_stop_eur": -21.87,
-    "gain_at_target_eur": 30.02
+    "gain_at_target_eur": 30.01
    },
    "sizing_yellow_10eur_risk": {
-    "entry_eur": 62.49,
-    "stop_eur": 59.17,
-    "target_eur": 67.82,
+    "entry_eur": 62.47,
+    "stop_eur": 59.16,
+    "target_eur": 67.81,
     "risk_per_share_eur": 3.31,
     "stop_pct": -5.3,
     "target_pct": 8.5,
@@ -114,7 +114,7 @@
     "breakeven_win_rate_pct": 38.0,
     "tradeable": true,
     "shares": 3,
-    "position_eur": 187.46,
+    "position_eur": 187.42,
     "loss_at_stop_eur": -11.93,
     "gain_at_target_eur": 14.01
    },
@@ -135,7 +135,7 @@
     "perf_1m": 0.0424,
     "perf_3m": 0.0761,
     "perf_12m": 0.0431,
-    "rs_3m": 0.1303,
+    "rs_3m": 0.1188,
     "mom_12_1": 0.0007,
     "high_60": 5202.0,
     "high_52w": 5526.0,
@@ -240,20 +240,20 @@
     "totalDebt": 32110000128,
     "totalCash": 5943000064,
     "ebitda": 10876000256,
-    "forwardPE": 17.4232,
-    "trailingPE": 13.6917,
+    "forwardPE": 17.488,
+    "trailingPE": 14.0824,
     "trailingPegRatio": null,
     "pegRatio": 1.06,
     "sharesOutstanding": 2153367701,
     "shortPercentOfFloat": null,
     "recommendationMean": 2.4,
     "numberOfAnalystOpinions": 15,
-    "targetMeanPrice": 5359.3296,
+    "targetMeanPrice": 5360.739,
     "next_earnings": "2027-02-11",
-    "trading_days_to_earnings": 36,
+    "trading_days_to_earnings": 35,
     "eps_up_30d": 1.0,
     "eps_down_30d": 3.0,
-    "market_cap_eur": 130409645329.0361,
+    "market_cap_eur": 130386265798.7297,
     "fcf_yield": 0.0516,
     "net_debt_to_ebitda": 2.4059,
     "net_cash": false
@@ -265,36 +265,36 @@
   {
    "symbol": "AMD",
    "name": "AMD",
-   "mom_12_1": 1.4331,
-   "close": 504.94,
+   "mom_12_1": 1.1096,
+   "close": 487.62,
    "currency": "USD"
   },
   {
    "symbol": "CRWD",
    "name": "CrowdStrike",
-   "mom_12_1": 1.0405,
-   "close": 256.12,
+   "mom_12_1": 0.9069,
+   "close": 253.46,
    "currency": "USD"
   },
   {
    "symbol": "PANW",
    "name": "Palo Alto Networks",
-   "mom_12_1": 0.946,
-   "close": 493.26,
-   "currency": "USD"
-  },
-  {
-   "symbol": "FTNT",
-   "name": "Fortinet",
-   "mom_12_1": 0.6484,
-   "close": 195.13,
+   "mom_12_1": 0.8371,
+   "close": 492.88,
    "currency": "USD"
   },
   {
    "symbol": "TXN",
    "name": "Texas Instruments",
-   "mom_12_1": 0.6218,
-   "close": 299.03,
+   "mom_12_1": 0.6284,
+   "close": 293.7,
+   "currency": "USD"
+  },
+  {
+   "symbol": "FTNT",
+   "name": "Fortinet",
+   "mom_12_1": 0.6039,
+   "close": 199.41,
    "currency": "USD"
   }
  ],
