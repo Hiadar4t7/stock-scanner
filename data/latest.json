@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T12:34:42+00:00",
- "data_date_us": "2026-12-23",
+ "generated_at_utc": "2026-12-25T12:20:55+00:00",
+ "data_date_us": "2026-12-24",
  "settings": {
   "risk_eur": 20.0,
   "pot_eur": 500.0,
@@ -9,15 +9,15 @@
   "min_score": 14
  },
  "market": {
-  "weather": "RED",
+  "weather": "GREEN",
   "spy": {
-   "close": 734.44,
-   "sma50": 739.1972,
-   "sma200": 736.7185,
-   "perf_3m": -0.0427,
-   "date": "2026-12-23"
+   "close": 740.23,
+   "sma50": 738.6098,
+   "sma200": 737.038,
+   "perf_3m": -0.0403,
+   "date": "2026-12-24"
   },
-  "vix": 15.68,
+  "vix": 14.82,
   "dax": {
    "close": 26305.62,
    "sma50": 25697.89,
@@ -26,11 +26,11 @@
  },
  "fx_eur_per_unit": {
   "EUR": 1.0,
-  "USD": 0.9348,
-  "GBP": 1.195272,
-  "CHF": 1.081385,
-  "DKK": 0.133785,
-  "GBp": 0.011953
+  "USD": 0.9332,
+  "GBP": 1.196086,
+  "CHF": 1.084234,
+  "DKK": 0.133786,
+  "GBp": 0.011961
  },
  "counts": {
   "watchlist": 150,
@@ -38,7 +38,7 @@
   "liquid_and_fresh": 148,
   "with_valid_setup": 1,
   "scored": 1,
-  "eligible": 0
+  "eligible": 1
  },
  "shortlist": [
   {
@@ -46,10 +46,10 @@
    "name": "Unilever",
    "region": "UK",
    "currency": "GBp",
-   "eur_per_unit": 0.011953,
-   "live_price_today": 5124.7427,
-   "eligible": false,
-   "total": 13,
+   "eur_per_unit": 0.011961,
+   "live_price_today": null,
+   "eligible": true,
+   "total": 15,
    "rows": {
     "1_business": 2,
     "2_revenue_growth": 1,
@@ -59,7 +59,7 @@
     "6_estimates": 0,
     "7_event_risk": 2,
     "8_trend": 2,
-    "9_market_weather": 0,
+    "9_market_weather": 2,
     "10_setup_rr": 1
    },
    "dealbreakers_ok": true,
@@ -68,9 +68,9 @@
     "strategy": 2,
     "entry_order": "stop-buy 0.5% above the base top",
     "entry": 5228.01,
-    "stop": 4950.8475,
+    "stop": 4951.3084,
     "target": 5674.51,
-    "rr": 1.611,
+    "rr": 1.6137,
     "target_note": "measured move: base height added to the breakout level",
     "fill_rule": "keep the trade only if the fill day's volume is at least 1.5x normal; exit if price closes back inside the base within 1-3 days",
     "hold_days": "5-30",
@@ -89,9 +89,9 @@
    },
    "other_valid_setups": [],
    "sizing_green_20eur_risk": {
-    "entry_eur": 62.49,
-    "stop_eur": 59.18,
-    "target_eur": 67.83,
+    "entry_eur": 62.53,
+    "stop_eur": 59.22,
+    "target_eur": 67.87,
     "risk_per_share_eur": 3.31,
     "stop_pct": -5.3,
     "target_pct": 8.5,
@@ -99,14 +99,14 @@
     "breakeven_win_rate_pct": 38.0,
     "tradeable": true,
     "shares": 6,
-    "position_eur": 374.93,
-    "loss_at_stop_eur": -21.88,
-    "gain_at_target_eur": 30.02
+    "position_eur": 375.19,
+    "loss_at_stop_eur": -21.86,
+    "gain_at_target_eur": 30.04
    },
    "sizing_yellow_10eur_risk": {
-    "entry_eur": 62.49,
-    "stop_eur": 59.18,
-    "target_eur": 67.83,
+    "entry_eur": 62.53,
+    "stop_eur": 59.22,
+    "target_eur": 67.87,
     "risk_per_share_eur": 3.31,
     "stop_pct": -5.3,
     "target_pct": 8.5,
@@ -114,44 +114,36 @@
     "breakeven_win_rate_pct": 38.0,
     "tradeable": true,
     "shares": 3,
-    "position_eur": 187.47,
-    "loss_at_stop_eur": -11.94,
-    "gain_at_target_eur": 14.01
+    "position_eur": 187.59,
+    "loss_at_stop_eur": -11.93,
+    "gain_at_target_eur": 14.02
    },
    "indicators": {
-    "date": "2026-12-23",
-    "close": 5126.0,
-    "high": 5147.0,
-    "low": 5049.0,
-    "chg_1d": 0.0116,
-    "sma20": 5063.15,
-    "sma50": 4975.28,
-    "sma200": 4624.0625,
-    "rsi14": 58.4771,
-    "rsi2": 93.927,
-    "atr14": 86.5249,
-    "atr_pct": 0.0169,
-    "rel_vol": 1.1907,
-    "perf_1m": 0.0343,
-    "perf_3m": 0.0989,
-    "perf_12m": 0.0595,
-    "rs_3m": 0.1416,
-    "mom_12_1": 0.0244,
+    "date": "2026-12-24",
+    "close": 5111.0,
+    "high": 5128.0,
+    "low": 5106.0,
+    "chg_1d": -0.0029,
+    "sma20": 5065.6,
+    "sma50": 4979.19,
+    "sma200": 4625.48,
+    "rsi14": 57.007,
+    "rsi2": 71.1208,
+    "atr14": 81.9159,
+    "atr_pct": 0.016,
+    "rel_vol": 0.143,
+    "perf_1m": 0.0087,
+    "perf_3m": 0.0942,
+    "perf_12m": 0.0516,
+    "rs_3m": 0.1345,
+    "mom_12_1": 0.0426,
     "high_60": 5202.0,
     "high_52w": 5526.0,
-    "dist_52w_high": -0.0724,
-    "down_streak": 0.0,
+    "dist_52w_high": -0.0751,
+    "down_streak": 1.0,
     "base_range_30": 0.0858,
     "event_gaps": [],
     "bars_10": [
-     [
-      "2026-12-10",
-      5131.0,
-      5131.0,
-      5040.0,
-      5045.0,
-      3289251
-     ],
      [
       "2026-12-11",
       5032.0,
@@ -223,6 +215,14 @@
       5049.0,
       5126.0,
       4495161
+     ],
+     [
+      "2026-12-24",
+      5127.0,
+      5128.0,
+      5106.0,
+      5111.0,
+      519727
      ]
     ]
    },
@@ -240,61 +240,61 @@
     "totalDebt": 32110000128,
     "totalCash": 5943000064,
     "ebitda": 10876000256,
-    "forwardPE": 17.4846,
-    "trailingPE": 13.8889,
+    "forwardPE": 17.4369,
+    "trailingPE": 13.8509,
     "trailingPegRatio": null,
-    "pegRatio": 1.06,
+    "pegRatio": 1.08,
     "sharesOutstanding": 2153367701,
     "shortPercentOfFloat": null,
     "recommendationMean": 2.4,
     "numberOfAnalystOpinions": 15,
-    "targetMeanPrice": 5359.7144,
+    "targetMeanPrice": 5355.87,
     "next_earnings": "2027-02-11",
-    "trading_days_to_earnings": 35,
+    "trading_days_to_earnings": 34,
     "eps_up_30d": 1.0,
     "eps_down_30d": 3.0,
-    "market_cap_eur": 131936017235.453,
-    "fcf_yield": 0.051,
+    "market_cap_eur": 131639624952.3715,
+    "fcf_yield": 0.0511,
     "net_debt_to_ebitda": 2.4059,
     "net_cash": false
    },
-   "turnover_eur_m": 231.3
+   "turnover_eur_m": 222.1
   }
  ],
  "momentum_top5_strategy6": [
   {
    "symbol": "AMD",
    "name": "AMD",
-   "mom_12_1": 1.1096,
-   "close": 487.62,
+   "mom_12_1": 0.9231,
+   "close": 481.1,
    "currency": "USD"
   },
   {
    "symbol": "PANW",
    "name": "Palo Alto Networks",
-   "mom_12_1": 0.8652,
-   "close": 496.6,
+   "mom_12_1": 0.8764,
+   "close": 500.95,
    "currency": "USD"
   },
   {
    "symbol": "CRWD",
    "name": "CrowdStrike",
-   "mom_12_1": 0.7301,
-   "close": 257.07,
-   "currency": "USD"
-  },
-  {
-   "symbol": "TXN",
-   "name": "Texas Instruments",
-   "mom_12_1": 0.6284,
-   "close": 293.7,
+   "mom_12_1": 0.7614,
+   "close": 259.64,
    "currency": "USD"
   },
   {
    "symbol": "FTNT",
    "name": "Fortinet",
-   "mom_12_1": 0.6039,
-   "close": 199.41,
+   "mom_12_1": 0.6427,
+   "close": 202.14,
+   "currency": "USD"
+  },
+  {
+   "symbol": "TXN",
+   "name": "Texas Instruments",
+   "mom_12_1": 0.4595,
+   "close": 293.69,
    "currency": "USD"
   }
  ],

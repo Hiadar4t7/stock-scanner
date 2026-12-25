@@ -1,9 +1,9 @@
-# Daily scan data - 2026-12-23
-Generated 2026-12-24T12:34:42+00:00 UTC. Market weather: **RED**.
+# Daily scan data - 2026-12-24
+Generated 2026-12-25T12:20:55+00:00 UTC. Market weather: **GREEN**.
 
 | # | Stock | Score | Strategy | Entry | Stop | Target | R:R | Eligible |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ULVR.L Unilever | 13/20 | 2 | 5228.01 | 4950.8475 | 5674.51 | 1.611 | False |
+| 1 | ULVR.L Unilever | 15/20 | 2 | 5228.01 | 4951.3084 | 5674.51 | 1.6137 | True |
 
 Errors: 2
 - no price data: ROG.SW
