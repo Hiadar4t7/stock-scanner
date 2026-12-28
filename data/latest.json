@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-25T12:20:55+00:00",
+ "generated_at_utc": "2026-12-28T06:28:12+00:00",
  "data_date_us": "2026-12-24",
  "settings": {
   "risk_eur": 20.0,
@@ -26,11 +26,11 @@
  },
  "fx_eur_per_unit": {
   "EUR": 1.0,
-  "USD": 0.9332,
-  "GBP": 1.196086,
-  "CHF": 1.084234,
-  "DKK": 0.133786,
-  "GBp": 0.011961
+  "USD": 0.9353,
+  "GBP": 1.195029,
+  "CHF": 1.082368,
+  "DKK": 0.133783,
+  "GBp": 0.01195
  },
  "counts": {
   "watchlist": 150,
@@ -46,7 +46,7 @@
    "name": "Unilever",
    "region": "UK",
    "currency": "GBp",
-   "eur_per_unit": 0.011961,
+   "eur_per_unit": 0.01195,
    "live_price_today": null,
    "eligible": true,
    "total": 15,
@@ -89,9 +89,9 @@
    },
    "other_valid_setups": [],
    "sizing_green_20eur_risk": {
-    "entry_eur": 62.53,
-    "stop_eur": 59.22,
-    "target_eur": 67.87,
+    "entry_eur": 62.48,
+    "stop_eur": 59.17,
+    "target_eur": 67.81,
     "risk_per_share_eur": 3.31,
     "stop_pct": -5.3,
     "target_pct": 8.5,
@@ -99,14 +99,14 @@
     "breakeven_win_rate_pct": 38.0,
     "tradeable": true,
     "shares": 6,
-    "position_eur": 375.19,
-    "loss_at_stop_eur": -21.86,
-    "gain_at_target_eur": 30.04
+    "position_eur": 374.86,
+    "loss_at_stop_eur": -21.84,
+    "gain_at_target_eur": 30.01
    },
    "sizing_yellow_10eur_risk": {
-    "entry_eur": 62.53,
-    "stop_eur": 59.22,
-    "target_eur": 67.87,
+    "entry_eur": 62.48,
+    "stop_eur": 59.17,
+    "target_eur": 67.81,
     "risk_per_share_eur": 3.31,
     "stop_pct": -5.3,
     "target_pct": 8.5,
@@ -114,9 +114,9 @@
     "breakeven_win_rate_pct": 38.0,
     "tradeable": true,
     "shares": 3,
-    "position_eur": 187.59,
-    "loss_at_stop_eur": -11.93,
-    "gain_at_target_eur": 14.02
+    "position_eur": 187.43,
+    "loss_at_stop_eur": -11.92,
+    "gain_at_target_eur": 14.01
    },
    "indicators": {
     "date": "2026-12-24",
@@ -248,17 +248,17 @@
     "shortPercentOfFloat": null,
     "recommendationMean": 2.4,
     "numberOfAnalystOpinions": 15,
-    "targetMeanPrice": 5355.87,
+    "targetMeanPrice": 5360.483,
     "next_earnings": "2027-02-11",
-    "trading_days_to_earnings": 34,
+    "trading_days_to_earnings": 33,
     "eps_up_30d": 1.0,
     "eps_down_30d": 3.0,
-    "market_cap_eur": 131639624952.3715,
-    "fcf_yield": 0.0511,
+    "market_cap_eur": 131523214546.4756,
+    "fcf_yield": 0.0512,
     "net_debt_to_ebitda": 2.4059,
     "net_cash": false
    },
-   "turnover_eur_m": 222.1
+   "turnover_eur_m": 221.9
   }
  ],
  "momentum_top5_strategy6": [
