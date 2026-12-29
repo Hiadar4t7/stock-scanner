@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-28T14:29:12+00:00",
- "data_date_us": "2026-12-24",
+ "generated_at_utc": "2026-12-29T06:28:22+00:00",
+ "data_date_us": "2026-12-28",
  "settings": {
   "risk_eur": 20.0,
   "pot_eur": 500.0,
@@ -11,42 +11,259 @@
  "market": {
   "weather": "GREEN",
   "spy": {
-   "close": 740.23,
-   "sma50": 738.6098,
-   "sma200": 737.038,
-   "perf_3m": -0.0403,
-   "date": "2026-12-24"
+   "close": 738.58,
+   "sma50": 737.9456,
+   "sma200": 737.4006,
+   "perf_3m": -0.0353,
+   "date": "2026-12-28"
   },
-  "vix": 14.82,
+  "vix": 15.43,
   "dax": {
-   "close": 26305.62,
-   "sma50": 25697.89,
-   "sma200": 25110.96
+   "close": 26454.58,
+   "sma50": 25719.32,
+   "sma200": 25125.41
   }
  },
  "fx_eur_per_unit": {
   "EUR": 1.0,
-  "USD": 0.9369,
-  "GBP": 1.196988,
-  "CHF": 1.083248,
-  "DKK": 0.133785,
-  "GBp": 0.01197
+  "USD": 0.9373,
+  "GBP": 1.197705,
+  "CHF": 1.082931,
+  "DKK": 0.133769,
+  "GBp": 0.011977
  },
  "counts": {
   "watchlist": 150,
   "with_data": 148,
   "liquid_and_fresh": 148,
-  "with_valid_setup": 1,
-  "scored": 1,
-  "eligible": 1
+  "with_valid_setup": 2,
+  "scored": 2,
+  "eligible": 2
  },
  "shortlist": [
+  {
+   "symbol": "ABNB",
+   "name": "Airbnb",
+   "region": "US",
+   "currency": "USD",
+   "eur_per_unit": 0.9373,
+   "live_price_today": null,
+   "eligible": true,
+   "total": 16,
+   "rows": {
+    "1_business": 2,
+    "2_revenue_growth": 2,
+    "3_free_cash_flow": 2,
+    "4_debt": 2,
+    "5_valuation": 0,
+    "6_estimates": 2,
+    "7_event_risk": 2,
+    "8_trend": 1,
+    "9_market_weather": 2,
+    "10_setup_rr": 1
+   },
+   "dealbreakers_ok": true,
+   "notes": [],
+   "best_setup": {
+    "strategy": 1,
+    "entry_order": "stop-buy just above the last day's high",
+    "entry": 184.5461,
+    "stop": 176.9547,
+    "target": 197.87,
+    "rr": 1.7551,
+    "target_note": "60-day high: sell half there, trail the rest (2R/3R levels below)",
+    "hold_days": "3-15",
+    "time_stop_days": 10,
+    "conditions": {
+     "trend_close_gt_sma50_gt_sma200": true,
+     "stronger_than_spy_3m": true,
+     "pullback_3_to_8pct_from_15d_high": true,
+     "near_sma20_or_sma50": true,
+     "rsi14_35_to_55": true,
+     "lower_volume_on_down_days": true,
+     "target_at_least_1_5R_away": true
+    },
+    "valid": true
+   },
+   "other_valid_setups": [],
+   "sizing_green_20eur_risk": {
+    "entry_eur": 172.98,
+    "stop_eur": 165.86,
+    "target_eur": 185.46,
+    "risk_per_share_eur": 7.12,
+    "stop_pct": -4.1,
+    "target_pct": 7.2,
+    "risk_budget_eur": 20.0,
+    "breakeven_win_rate_pct": 36.0,
+    "tradeable": true,
+    "shares": 2,
+    "position_eur": 345.95,
+    "loss_at_stop_eur": -16.23,
+    "gain_at_target_eur": 22.98
+   },
+   "sizing_yellow_10eur_risk": {
+    "entry_eur": 172.98,
+    "stop_eur": 165.86,
+    "target_eur": 185.46,
+    "risk_per_share_eur": 7.12,
+    "stop_pct": -4.1,
+    "target_pct": 7.2,
+    "risk_budget_eur": 10.0,
+    "breakeven_win_rate_pct": 36.0,
+    "tradeable": true,
+    "shares": 1,
+    "position_eur": 172.98,
+    "loss_at_stop_eur": -9.12,
+    "gain_at_target_eur": 10.49
+   },
+   "indicators": {
+    "date": "2026-12-28",
+    "close": 182.44,
+    "high": 184.04,
+    "low": 180.33,
+    "chg_1d": -0.0118,
+    "sma20": 183.9095,
+    "sma50": 179.0489,
+    "sma200": 156.9269,
+    "rsi14": 50.5577,
+    "rsi2": 20.3383,
+    "atr14": 5.0609,
+    "atr_pct": 0.0277,
+    "rel_vol": 0.4122,
+    "perf_1m": 0.0598,
+    "perf_3m": 0.1689,
+    "perf_12m": 0.3338,
+    "rs_3m": 0.2042,
+    "mom_12_1": 0.2586,
+    "high_60": 197.87,
+    "high_52w": 197.87,
+    "dist_52w_high": -0.078,
+    "down_streak": 1.0,
+    "base_range_30": 0.1334,
+    "event_gaps": [],
+    "bars_10": [
+     [
+      "2026-12-14",
+      190.18,
+      190.82,
+      185.75,
+      185.78,
+      4461300
+     ],
+     [
+      "2026-12-15",
+      187.43,
+      187.83,
+      180.03,
+      180.12,
+      5816300
+     ],
+     [
+      "2026-12-16",
+      177.97,
+      183.98,
+      177.97,
+      182.21,
+      4536200
+     ],
+     [
+      "2026-12-17",
+      180.68,
+      183.86,
+      180.68,
+      182.45,
+      3895800
+     ],
+     [
+      "2026-12-18",
+      181.88,
+      186.26,
+      181.14,
+      184.37,
+      10669000
+     ],
+     [
+      "2026-12-21",
+      183.88,
+      186.41,
+      183.26,
+      185.18,
+      3071500
+     ],
+     [
+      "2026-12-22",
+      187.05,
+      187.54,
+      183.26,
+      184.61,
+      3112300
+     ],
+     [
+      "2026-12-23",
+      184.67,
+      185.48,
+      182.88,
+      183.6,
+      2353100
+     ],
+     [
+      "2026-12-24",
+      183.95,
+      185.52,
+      183.64,
+      184.62,
+      1068900
+     ],
+     [
+      "2026-12-28",
+      183.74,
+      184.04,
+      180.33,
+      182.44,
+      1833300
+     ]
+    ]
+   },
+   "fundamentals": {
+    "source": "Yahoo Finance via yfinance",
+    "longName": "Airbnb, Inc.",
+    "sector": "Consumer Cyclical",
+    "industry": "Travel Services",
+    "financialCurrency": "USD",
+    "profitMargins": 0.2302,
+    "operatingMargins": 0.2249,
+    "revenueGrowth": 0.189,
+    "earningsGrowth": 0.427,
+    "freeCashflow": 3249999872,
+    "totalDebt": 2515000064,
+    "totalCash": 12590000128,
+    "ebitda": 3148999936,
+    "forwardPE": 28.7768,
+    "trailingPE": 34.2289,
+    "trailingPegRatio": null,
+    "pegRatio": 3.94,
+    "sharesOutstanding": 424579862,
+    "shortPercentOfFloat": 0.032,
+    "recommendationMean": 1.8182,
+    "numberOfAnalystOpinions": 40,
+    "targetMeanPrice": 208.2545,
+    "next_earnings": "2027-02-11",
+    "trading_days_to_earnings": 32,
+    "eps_up_30d": 32.0,
+    "eps_down_30d": 4.0,
+    "market_cap_eur": 72603585547.6184,
+    "fcf_yield": 0.042,
+    "net_debt_to_ebitda": -3.1994,
+    "net_cash": true
+   },
+   "turnover_eur_m": 760.6
+  },
   {
    "symbol": "ULVR.L",
    "name": "Unilever",
    "region": "UK",
    "currency": "GBp",
-   "eur_per_unit": 0.01197,
+   "eur_per_unit": 0.011977,
    "live_price_today": null,
    "eligible": true,
    "total": 15,
@@ -89,9 +306,9 @@
    },
    "other_valid_setups": [],
    "sizing_green_20eur_risk": {
-    "entry_eur": 62.58,
-    "stop_eur": 59.27,
-    "target_eur": 67.92,
+    "entry_eur": 62.62,
+    "stop_eur": 59.3,
+    "target_eur": 67.96,
     "risk_per_share_eur": 3.31,
     "stop_pct": -5.3,
     "target_pct": 8.5,
@@ -99,14 +316,14 @@
     "breakeven_win_rate_pct": 38.0,
     "tradeable": true,
     "shares": 6,
-    "position_eur": 375.47,
-    "loss_at_stop_eur": -21.87,
-    "gain_at_target_eur": 30.07
+    "position_eur": 375.7,
+    "loss_at_stop_eur": -21.88,
+    "gain_at_target_eur": 30.09
    },
    "sizing_yellow_10eur_risk": {
-    "entry_eur": 62.58,
-    "stop_eur": 59.27,
-    "target_eur": 67.92,
+    "entry_eur": 62.62,
+    "stop_eur": 59.3,
+    "target_eur": 67.96,
     "risk_per_share_eur": 3.31,
     "stop_pct": -5.3,
     "target_pct": 8.5,
@@ -114,9 +331,9 @@
     "breakeven_win_rate_pct": 38.0,
     "tradeable": true,
     "shares": 3,
-    "position_eur": 187.74,
+    "position_eur": 187.85,
     "loss_at_stop_eur": -11.94,
-    "gain_at_target_eur": 14.03
+    "gain_at_target_eur": 14.04
    },
    "indicators": {
     "date": "2026-12-24",
@@ -135,7 +352,7 @@
     "perf_1m": 0.0087,
     "perf_3m": 0.0942,
     "perf_12m": 0.0516,
-    "rs_3m": 0.1345,
+    "rs_3m": 0.1295,
     "mom_12_1": 0.0426,
     "high_60": 5202.0,
     "high_52w": 5526.0,
@@ -248,53 +465,53 @@
     "shortPercentOfFloat": null,
     "recommendationMean": 2.4,
     "numberOfAnalystOpinions": 15,
-    "targetMeanPrice": 5352.091,
+    "targetMeanPrice": 5348.696,
     "next_earnings": "2027-02-11",
-    "trading_days_to_earnings": 33,
+    "trading_days_to_earnings": 32,
     "eps_up_30d": 1.0,
     "eps_down_30d": 3.0,
-    "market_cap_eur": 131738888674.9753,
+    "market_cap_eur": 131817784537.152,
     "fcf_yield": 0.0511,
     "net_debt_to_ebitda": 2.4059,
     "net_cash": false
    },
-   "turnover_eur_m": 222.3
+   "turnover_eur_m": 222.4
   }
  ],
  "momentum_top5_strategy6": [
   {
-   "symbol": "AMD",
-   "name": "AMD",
-   "mom_12_1": 0.9231,
-   "close": 481.1,
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "mom_12_1": 0.9023,
+   "close": 500.11,
    "currency": "USD"
   },
   {
-   "symbol": "PANW",
-   "name": "Palo Alto Networks",
-   "mom_12_1": 0.8764,
-   "close": 500.95,
+   "symbol": "AMD",
+   "name": "AMD",
+   "mom_12_1": 0.8882,
+   "close": 484.13,
    "currency": "USD"
   },
   {
    "symbol": "CRWD",
    "name": "CrowdStrike",
-   "mom_12_1": 0.7614,
-   "close": 259.64,
+   "mom_12_1": 0.7547,
+   "close": 259.28,
    "currency": "USD"
   },
   {
    "symbol": "FTNT",
    "name": "Fortinet",
-   "mom_12_1": 0.6427,
-   "close": 202.14,
+   "mom_12_1": 0.6625,
+   "close": 202.79,
    "currency": "USD"
   },
   {
    "symbol": "TXN",
    "name": "Texas Instruments",
-   "mom_12_1": 0.4595,
-   "close": 293.69,
+   "mom_12_1": 0.5254,
+   "close": 295.19,
    "currency": "USD"
   }
  ],
