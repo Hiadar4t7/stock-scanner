@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-30T06:28:06+00:00",
+ "generated_at_utc": "2026-12-30T12:56:14+00:00",
  "data_date_us": "2026-12-29",
  "settings": {
   "risk_eur": 20.0,
@@ -26,11 +26,11 @@
  },
  "fx_eur_per_unit": {
   "EUR": 1.0,
-  "USD": 0.9407,
-  "GBP": 1.197863,
-  "CHF": 1.085293,
-  "DKK": 0.133769,
-  "GBp": 0.011979
+  "USD": 0.9426,
+  "GBP": 1.198566,
+  "CHF": 1.085529,
+  "DKK": 0.133767,
+  "GBp": 0.011986
  },
  "counts": {
   "watchlist": 150,
@@ -46,7 +46,7 @@
    "name": "Airbnb",
    "region": "US",
    "currency": "USD",
-   "eur_per_unit": 0.9407,
+   "eur_per_unit": 0.9426,
    "live_price_today": null,
    "eligible": false,
    "total": 15,
@@ -87,34 +87,34 @@
    },
    "other_valid_setups": [],
    "sizing_green_20eur_risk": {
-    "entry_eur": 172.0,
-    "stop_eur": 165.21,
-    "target_eur": 186.14,
-    "risk_per_share_eur": 6.79,
+    "entry_eur": 172.35,
+    "stop_eur": 165.54,
+    "target_eur": 186.51,
+    "risk_per_share_eur": 6.8,
     "stop_pct": -3.9,
     "target_pct": 8.2,
     "risk_budget_eur": 20.0,
     "breakeven_win_rate_pct": 32.0,
     "tradeable": true,
     "shares": 2,
-    "position_eur": 344.0,
-    "loss_at_stop_eur": -15.58,
-    "gain_at_target_eur": 26.28
+    "position_eur": 344.69,
+    "loss_at_stop_eur": -15.6,
+    "gain_at_target_eur": 26.33
    },
    "sizing_yellow_10eur_risk": {
-    "entry_eur": 172.0,
-    "stop_eur": 165.21,
-    "target_eur": 186.14,
-    "risk_per_share_eur": 6.79,
+    "entry_eur": 172.35,
+    "stop_eur": 165.54,
+    "target_eur": 186.51,
+    "risk_per_share_eur": 6.8,
     "stop_pct": -3.9,
     "target_pct": 8.2,
     "risk_budget_eur": 10.0,
     "breakeven_win_rate_pct": 32.0,
     "tradeable": true,
     "shares": 1,
-    "position_eur": 172.0,
-    "loss_at_stop_eur": -8.79,
-    "gain_at_target_eur": 12.14
+    "position_eur": 172.35,
+    "loss_at_stop_eur": -8.8,
+    "gain_at_target_eur": 12.17
    },
    "indicators": {
     "date": "2026-12-29",
@@ -251,20 +251,20 @@
     "trading_days_to_earnings": 31,
     "eps_up_30d": 32.0,
     "eps_down_30d": 4.0,
-    "market_cap_eur": 72739144169.5124,
+    "market_cap_eur": 72886062048.7314,
     "fcf_yield": 0.042,
     "net_debt_to_ebitda": -3.1994,
     "net_cash": true
    },
-   "turnover_eur_m": 728.1
+   "turnover_eur_m": 729.6
   },
   {
    "symbol": "ULVR.L",
    "name": "Unilever",
    "region": "UK",
    "currency": "GBp",
-   "eur_per_unit": 0.011979,
-   "live_price_today": null,
+   "eur_per_unit": 0.011986,
+   "live_price_today": 5103.0,
    "eligible": false,
    "total": 13,
    "rows": {
@@ -306,9 +306,9 @@
    },
    "other_valid_setups": [],
    "sizing_green_20eur_risk": {
-    "entry_eur": 62.62,
-    "stop_eur": 59.31,
-    "target_eur": 67.97,
+    "entry_eur": 62.66,
+    "stop_eur": 59.35,
+    "target_eur": 68.01,
     "risk_per_share_eur": 3.31,
     "stop_pct": -5.3,
     "target_pct": 8.5,
@@ -316,14 +316,14 @@
     "breakeven_win_rate_pct": 38.0,
     "tradeable": true,
     "shares": 6,
-    "position_eur": 375.75,
-    "loss_at_stop_eur": -21.87,
-    "gain_at_target_eur": 30.09
+    "position_eur": 375.97,
+    "loss_at_stop_eur": -21.88,
+    "gain_at_target_eur": 30.11
    },
    "sizing_yellow_10eur_risk": {
-    "entry_eur": 62.62,
-    "stop_eur": 59.31,
-    "target_eur": 67.97,
+    "entry_eur": 62.66,
+    "stop_eur": 59.35,
+    "target_eur": 68.01,
     "risk_per_share_eur": 3.31,
     "stop_pct": -5.3,
     "target_pct": 8.5,
@@ -331,8 +331,8 @@
     "breakeven_win_rate_pct": 38.0,
     "tradeable": true,
     "shares": 3,
-    "position_eur": 187.87,
-    "loss_at_stop_eur": -11.93,
+    "position_eur": 187.98,
+    "loss_at_stop_eur": -11.94,
     "gain_at_target_eur": 14.05
    },
    "indicators": {
@@ -348,7 +348,7 @@
     "rsi2": 52.4444,
     "atr14": 78.922,
     "atr_pct": 0.0155,
-    "rel_vol": 0.4347,
+    "rel_vol": 0.4436,
     "perf_1m": 0.0075,
     "perf_3m": 0.105,
     "perf_12m": 0.0502,
@@ -439,7 +439,7 @@
       5126.0,
       5086.0,
       5100.0,
-      1561181
+      1593946
      ]
     ]
    },
@@ -457,25 +457,25 @@
     "totalDebt": 32110000128,
     "totalCash": 5943000064,
     "ebitda": 10876000256,
-    "forwardPE": 17.3993,
-    "trailingPE": 13.7838,
+    "forwardPE": 17.4096,
+    "trailingPE": 13.8293,
     "trailingPegRatio": null,
     "pegRatio": 1.08,
-    "sharesOutstanding": 2153539141,
+    "sharesOutstanding": 2153367701,
     "shortPercentOfFloat": null,
     "recommendationMean": 2.4,
     "numberOfAnalystOpinions": 15,
-    "targetMeanPrice": 5348.0547,
+    "targetMeanPrice": 5344.8516,
     "next_earnings": "2027-02-11",
     "trading_days_to_earnings": 31,
     "eps_up_30d": 1.0,
     "eps_down_30d": 3.0,
-    "market_cap_eur": 131561893350.6201,
-    "fcf_yield": 0.0512,
+    "market_cap_eur": 131628671881.7095,
+    "fcf_yield": 0.0511,
     "net_debt_to_ebitda": 2.4059,
     "net_cash": false
    },
-   "turnover_eur_m": 219.4
+   "turnover_eur_m": 219.6
   }
  ],
  "momentum_top5_strategy6": [
